@@ -1,38 +1,49 @@
-# Rencana Pelatihan & Roadmap Mekatronika: Robot Transporter
+# Roadmap Belajar Mekatronika: Robot Transporter
+
+> **Mode saat ini:** Belajar mandiri (*self-learning*).
+> **Catatan:** Draf awal ini sebelumnya juga memuat ide silabus pelatihan 90 menit — struktur pelatihan tersebut disimpan sebagai referensi di bagian akhir agar tetap mudah dipakai ulang jika nanti ingin diajarkan ke orang lain.
+
+---
 
 ## 1. Pendekatan Utama
-- **Strategi:** *Software-First* (simulasi gratis berbasis *browser* pada pertemuan awal sebelum perakitan perangkat keras).
+- **Strategi:** *Software-First* (simulasi gratis berbasis *browser* sebelum merakit perangkat keras).
 - **Tujuan:** Membangun pemahaman arsitektur robot transporter (**Mekanik – Elektrik – Pemrograman**) melalui alur kerja *Sense – Think – Act*.
 
 ---
 
-## 2. Roadmap Belajar Mekatronika Transporter (100% Gratis)
+## 2. Roadmap Belajar (100% Gratis)
 
-### Fase 1: Fondasi Elektronika & Aktuator
-- **Materi:** Sinyal PWM, *H-Bridge motor driver* (L298N, BTS7960), kendali motor DC, servo/stepper (*gripper*/*lifter*), *rotary encoder*, dan kendali kecepatan PID.
+### Tahap 1: Logika Robot, Sensor & Simulator Pemula
+- **Fokus:** *Drive control*, sensor jarak & warna, aktuator pengambil objek (elektromagnet), *loop*, fungsi, dan *Finite State Machine* (FSM).
+- **Platform:**
+  - [VEXcode VR](https://vr.vex.com) — arena `Disk Mover`, mode **Python** *(platform utama saat ini)*.
+  - [GearsBot](https://gears.aposteriori.com.sg/) — alternatif 3D *open-source* berbasis Python, bisa mengubah konfigurasi sensor/lengan sendiri.
+  - [Open Roberta Lab](https://lab.open-roberta.org) — alternatif simulator 2D *open-source* berbasis blok (bagus untuk *line follower*).
+- **Modul aktif:** [tahap-1-vexcode-vr/modul-vexcode-vr.md](tahap-1-vexcode-vr/modul-vexcode-vr.md).
+
+### Tahap 2: Fondasi Elektronika, Aktuator & Firmware
+- **Materi:** Sinyal PWM, *H-Bridge motor driver* (L298N, TB6612, BTS7960), kendali motor DC, servo/stepper (*gripper*/*lifter*), *rotary encoder*, dan kendali kecepatan PID.
+- **Platform Simulasi:**
+  - [Wokwi](https://wokwi.com) (ESP32, Arduino, Pico — C++ / MicroPython)
+  - [Tinkercad Circuits](https://www.tinkercad.com) (dasar rangkaian & Arduino)
 - **Referensi:**
   - [DroneBot Workshop](https://dronebotworkshop.com)
   - [Last Minute Engineers](https://lastminuteengineers.com)
   - [Robotics Project Hub](https://roboticsprojecthub.com/tutorials)
 
-### Fase 2: Desain Mekanik, CAD, & Kinematika Roda
+### Tahap 3: Desain Mekanik, CAD, Kinematika & Simulasi 3D
 - **Materi:** Desain 3D sasis, mekanisme angkut (*gripper* / *scissor lift*), perhitungan torsi, dan kinematika penggerak.
-- **Percabangan Sistem Penggerak:**
-  - **Cabang M1 (Differential Drive):** 2 roda penggerak independen + *caster wheel* (torsi besar, konstruksi sederhana, tidak bisa bergerak menyamping).
-  - **Cabang M2 (Omnidirectional / Mecanum):** 3–4 roda *omni*/*mecanum* (bisa *strafing* di ruang sempit, memerlukan matriks kinematika).
-- **Referensi:**
-  - [Onshape Free Plan](https://www.onshape.com) / [FreeCAD](https://www.freecad.org)
-  - [GrabCAD Community Library](https://grabcad.com/library)
-  - [How To Mechatronics](https://howtomechatronics.com)
-  - [Modern Robotics – Northwestern University](http://hades.mech.northwestern.edu/index.php/Modern_Robotics)
+- **Percabangan Sistem Penggerak** *(belum dikunci — pilih nanti saat masuk tahap ini)*:
+  - **Cabang M1 — Differential Drive:** 2 roda penggerak independen + *caster wheel* (torsi besar, konstruksi sederhana, tidak bisa bergerak menyamping).
+  - **Cabang M2 — Omnidirectional / Mecanum:** 3–4 roda *omni*/*mecanum* (bisa *strafing* di ruang sempit, memerlukan matriks kinematika).
+- **Platform & Referensi:**
+  - CAD: [Onshape Free Plan](https://www.onshape.com), [FreeCAD](https://www.freecad.org), [GrabCAD Community Library](https://grabcad.com/library)
+  - Simulasi 3D: [Robot Benchmark](https://robotbenchmark.net), [Webots](https://cyberbotics.com), [CoppeliaSim](https://www.coppeliarobotics.com), [Gazebo](https://gazebosim.org)
+  - Materi: [How To Mechatronics](https://howtomechatronics.com), [Modern Robotics – Northwestern University](http://hades.mech.northwestern.edu/index.php/Modern_Robotics)
 
-### Fase 3: Simulasi Fisika & Uji Algoritma
-- **Referensi:**
-  - [VEXcode VR](https://vr.vex.com) (simulasi misi transporter berbasis *browser*)
-  - [Tinkercad Circuits](https://www.tinkercad.com) & [Wokwi](https://wokwi.com) (simulasi mikrokontroler, sensor, dan motor)
-  - [Robot Benchmark](https://robotbenchmark.net), [Webots](https://cyberbotics.com), & [Gazebo](https://gazebosim.org)
+### Tahap 4: Percabangan Sistem Kendali & Navigasi
+*(Pilih 1 jalur utama dulu; jalur lain opsional setelah jalur utama jalan.)*
 
-### Fase 4: Percabangan Sistem Kendali & Navigasi
 - **Cabang K1 — Teleoperated (Manual Remote):**
   - *Fokus:* Komunikasi nirkabel latensi rendah (ESP-NOW/Bluetooth) dan presisi mekanisme *gripper*.
   - *Referensi:* DroneBot Workshop, Robotics Project Hub.
@@ -43,7 +54,7 @@
   - *Fokus:* LiDAR 2D, *wheel odometry*, IMU, *Sensor Fusion* (EKF), SLAM, dan navigasi otonom (ROS 2 Nav2).
   - *Referensi:* [Articulated Robotics](https://articulatedrobotics.xyz), [The Construct](https://www.theconstruct.ai), [Nav2 Docs](https://docs.nav2.org).
 
-### Fase 5: Integrasi Sistem & Troubleshooting
+### Tahap 5: Integrasi Hardware & Troubleshooting
 - **Checklist Teknis:**
   - Pemisahan *power rail* motor arus besar dengan suplai mikrokontroler (*buck converter* / BEC + kapasitor *decoupling*).
   - Kalibrasi batas mekanis (*end-stop*) agar aktuator tidak mengalami *stall current* berlebih.
@@ -51,39 +62,23 @@
 
 ---
 
-## 3. Silabus & Tugas Pertemuan Pertama (Fokus Pengkodean)
+## 3. Keputusan Terbuka (Diisi Seiring Progres)
 
-### Platform & Arena
-- **Platform:** [VEXcode VR](https://vr.vex.com) (Mode **Python**)
-- **Playground:** `Disk Mover`
+| Topik | Pilihan | Keputusan Saat Ini |
+| :--- | :--- | :--- |
+| Simulator Tahap 1 | VEXcode VR / GearsBot / Open Roberta | **VEXcode VR (Python)** |
+| Mikrokontroler Tahap 2 | ESP32 / Arduino / Raspberry Pi Pico | *Belum dikunci (rekomendasi: ESP32)* |
+| Penggerak (M1/M2) | Differential / Omni-Mecanum | *Belum dipilih* |
+| Kendali Utama (K1/K2/K3) | Teleop / Line-Grid / AMR ROS 2 | *Belum dipilih* |
 
-### Susunan Waktu (90 Menit)
-1. **00–20 Menit:** Pengenalan anatomi robot transporter (Mekanik, Elektrik, Pemrograman) & konsep *Sense – Think – Act*.
-2. **20–35 Menit:** Pengenalan antarmuka VEXcode VR Python (`drivetrain`, `magnet`, sensor warna/jarak, `while`/`for` loop, dan pengantar *Finite State Machine* / FSM).
-3. **35–75 Menit:** Pengerjaan mini-proyek **"Autonomous Disk Transporter"**.
-4. **75–90 Menit:** *Showcase* singkat dan evaluasi (jembatan menuju pemrograman C++/ESP32 di pertemuan berikutnya).
+---
 
-### Mini-Proyek: Autonomous Disk Transporter
-Memindahkan **3 cakram berwarna biru** ke dalam zona tujuan (*Blue Goal*) secara bertingkat:
-- **Level 1:** Gerak menggunakan jarak dan sudut tetap (`drive_for` & `turn_for`).
-- **Level 2:** Berhenti menggunakan pembacaan sensor warna bawah (`down_eye.detect(BLUE)`) + aktivasi elektromagnet.
-- **Level 3:** Membungkus siklus *Pick – Transport – Drop* ke dalam perulangan (`for` loop) atau struktur FSM.
+## 4. Arsip Ide: Format Pelatihan 90 Menit (Untuk Nanti)
 
-### Starter Code (VEXcode VR Python)
-```python
-def main():
-    # Pengaturan kecepatan awal
-    drivetrain.set_drive_velocity(60, PERCENT)
-    drivetrain.set_turn_velocity(40, PERCENT)
-    
-    # Siklus 1 cakram (Peserta diminta melengkapi & membuat loop untuk 3 cakram)
-    while not down_eye.detect(BLUE):
-        drivetrain.drive(FORWARD)
-        wait(5, MSEC)
-    
-    drivetrain.stop()
-    magnet.energize(BOOST) # Mengambil objek
-    
-    # TODO: Putar balik 180 derajat, kembali ke zona biru, dan jatuhkan objek (magnet.energize(DROP))
+Jika suatu saat materi belajar mandiri ini ingin diadaptasi menjadi kelas/pelatihan singkat di VEXcode VR (`Disk Mover`, Python):
+- **00–20 Menit:** Anatomi robot transporter (Mekanik, Elektrik, Pemrograman) & konsep *Sense – Think – Act*.
+- **20–35 Menit:** Pengenalan antarmuka VEXcode VR Python (`drivetrain`, `magnet`, sensor warna/jarak, `while`/`for`, pengantar FSM).
+- **35–75 Menit:** Mini-proyek **"Autonomous Disk Transporter"** (3 cakram biru: Level 1 jarak tetap → Level 2 deteksi sensor + magnet → Level 3 loop / FSM).
+- **75–90 Menit:** *Showcase* singkat & evaluasi (jembatan ke C++/ESP32).
 
-vr_thread(main)
+> **Catatan teknis:** Di `Disk Mover`, robot mulai di atas kotak *Blue Goal*, jadi gunakan `down_eye.near_object()` saat mendeteksi cakram agar tidak salah baca warna lantai zona awal. Detail kode dan *starter* lengkapnya ada di [tahap-1-vexcode-vr/modul-vexcode-vr.md](tahap-1-vexcode-vr/modul-vexcode-vr.md).
