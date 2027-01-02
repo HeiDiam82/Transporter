@@ -39,7 +39,7 @@
 - **Platform & Referensi:**
   - CAD: [Onshape Free Plan](https://www.onshape.com), [FreeCAD](https://www.freecad.org), [GrabCAD Community Library](https://grabcad.com/library)
   - Simulasi 3D: [Robot Benchmark](https://robotbenchmark.net), [Webots](https://cyberbotics.com), [CoppeliaSim](https://www.coppeliarobotics.com), [Gazebo](https://gazebosim.org)
-  - Materi: [How To Mechatronics](https://howtomechatronics.com), [Modern Robotics – Northwestern University](http://hades.mech.northwestern.edu/index.php/Modern_Robotics)
+  - Materi & GitHub: [How To Mechatronics](https://howtomechatronics.com), [Modern Robotics – Northwestern University](http://hades.mech.northwestern.edu/index.php/Modern_Robotics), [NxRLab/ModernRobotics](https://github.com/NxRLab/ModernRobotics), [AtsushiSakai/PythonRobotics](https://github.com/AtsushiSakai/PythonRobotics) (algoritma navigasi, PID, path planning & SLAM), [kiloreux/awesome-robotics](https://github.com/kiloreux/awesome-robotics)
 
 ### Tahap 4: Percabangan Sistem Kendali & Navigasi
 *(Pilih 1 jalur utama dulu; jalur lain opsional setelah jalur utama jalan.)*
@@ -47,17 +47,20 @@
 - **Cabang K1 — Teleoperated (Manual Remote):**
   - *Fokus:* Komunikasi nirkabel latensi rendah (ESP-NOW/Bluetooth) dan presisi mekanisme *gripper*.
   - *Referensi:* DroneBot Workshop, Robotics Project Hub.
+  - *GitHub:* [izzumhd/r_transporter-un](https://github.com/izzumhd/r_transporter-un) (ESP32 + L298N + 2-servo *gripper* + PS3 Bluetooth), [khalid999devs/Food_Delivery_Robot_IOT](https://github.com/khalid999devs/Food_Delivery_Robot_IOT) (ESP32/Arduino transporter + web/MQTT).
 - **Cabang K2 — Line / Grid Transporter:**
   - *Fokus:* PID *line following*, deteksi persimpangan (*intersection counting*), dan *Pick-and-Place State Machine*.
   - *Referensi:* Robotics Project Hub, Pololu QTR Sensor Docs.
+  - *GitHub:* [pololu/qtr-sensors-arduino](https://github.com/pololu/qtr-sensors-arduino) (library standar sensor garis IR), [youcefboubidi/pid-line-follower-esp32-mini](https://github.com/youcefboubidi/pid-line-follower-esp32-mini), [amjed-ali-k/ESP-32-Line-Follower](https://github.com/amjed-ali-k/ESP-32-Line-Follower).
 - **Cabang K3 — Autonomous Mobile Robot (AMR / AGV):**
   - *Fokus:* LiDAR 2D, *wheel odometry*, IMU, *Sensor Fusion* (EKF), SLAM, dan navigasi otonom (ROS 2 Nav2).
   - *Referensi:* [Articulated Robotics](https://articulatedrobotics.xyz), [The Construct](https://www.theconstruct.ai), [Nav2 Docs](https://docs.nav2.org).
+  - *GitHub:* [joshnewans/articubot_one](https://github.com/joshnewans/articubot_one) (template mobile robot ROS 2 + Gazebo), [linorobot/linorobot2](https://github.com/linorobot/linorobot2) & [linorobot/linorobot2_hardware](https://github.com/linorobot/linorobot2_hardware) (ROS 2 + ESP32 `micro-ROS`, mendukung 2WD/4WD/Mecanum).
 
 ### Tahap 5: Integrasi Hardware & Troubleshooting
 - **Checklist Teknis:**
   - Pemisahan *power rail* motor arus besar dengan suplai mikrokontroler (*buck converter* / BEC + kapasitor *decoupling*).
-  - Kalibrasi batas mekanis (*end-stop*) agar aktuator tidak mengalami *stall current* berlebih.
+  - Kalibrasi batas mekanis (*end-stop*) agar aktuator tidak mengalami *stall current* berlebih — referensi library: [twrackers/Gripper-library](https://github.com/twrackers/Gripper-library) (proteksi *stall-timeout* servo *gripper*).
   - Implementasi logika *fail-safe* saat objek terlepas atau koneksi terputus.
 
 ---
