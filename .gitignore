@@ -11,3 +11,6 @@ __pycache__/
 # Temporary / editor local files
 *.tmp
 *.bak
+
+# Personal learning tracker (local only)
+TRACKER.md
