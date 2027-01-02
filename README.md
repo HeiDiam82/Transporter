@@ -22,8 +22,11 @@ Repository dokumentasi **belajar mandiri** untuk memahami arsitektur **Robot Tra
 Transporter/
 ├── README.md                          # Ringkasan & peta navigasi repo
 ├── rencana.md                         # Roadmap lengkap, cabang teknologi & referensi
+├── TRACKER.md                         # Tracker progres harian & bukti screenshot
+├── bukti/                             # Penyimpanan screenshot bukti tiap sesi
 └── tahap-1-vexcode-vr/
-    └── modul-vexcode-vr.md            # Modul belajar mandiri VEXcode VR (Python)
+    ├── modul-vexcode-vr.md            # Modul belajar mandiri VEXcode VR (Markdown)
+    └── Modul-Tahap-1-VEXcode-VR.docx  # Modul belajar versi Word + visualisasi
 ```
 
 *(Folder `tahap-2-...`, `tahap-3-...`, dan folder kode eksperimen akan dibuat bertahap saat masuk ke masing-masing tahap.)*
@@ -34,7 +37,7 @@ Transporter/
 
 1. Baca peta jalan besarnya di [rencana.md](rencana.md).
 2. Lanjutkan praktik aktif di [tahap-1-vexcode-vr/modul-vexcode-vr.md](tahap-1-vexcode-vr/modul-vexcode-vr.md).
-3. Centang tabel **Log Progres** dan catat *bug* / temuan di setiap sesi agar dokumentasi ini juga mudah diolah kembali kalau nanti ingin dijadikan materi pelatihan.
+3. Setor screenshot hasil tiap sesi untuk dicatat di [TRACKER.md](TRACKER.md) (tersimpan rapi di folder `bukti/`) agar progres harian tetap terpantau dan mudah diolah ulang jika nanti dijadikan materi pelatihan.
 
 ---
 
