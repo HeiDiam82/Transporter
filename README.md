@@ -25,7 +25,8 @@ Transporter/
 ├── TRACKER.md                         # Tracker progres harian & bukti screenshot (lokal)
 ├── bukti/                             # Penyimpanan screenshot bukti tiap sesi
 ├── tahap-1-gearsbot/
-│   └── modul-gearsbot.md              # Modul aktif Tahap 1 — GearsBot (Python)
+│   ├── modul-gearsbot.md              # Modul aktif Tahap 1 — GearsBot (Markdown)
+│   └── Modul-Tahap-1-GearsBot.docx    # Modul aktif versi Word + visualisasi
 └── tahap-1-vexcode-vr/                # Arsip modul awal VEXcode VR (mode Blocks di versi gratis)
     ├── modul-vexcode-vr.md
     └── Modul-Tahap-1-VEXcode-VR.docx

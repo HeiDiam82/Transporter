@@ -12,5 +12,6 @@ __pycache__/
 *.tmp
 *.bak
 
-# Personal learning tracker (local only)
+# Personal learning notes & tracker (local only)
 TRACKER.md
+ASK.md
