@@ -14,12 +14,12 @@
 ## 2. Roadmap Belajar (100% Gratis)
 
 ### Tahap 1: Logika Robot, Sensor & Simulator Pemula
-- **Fokus:** *Drive control*, sensor jarak & warna, aktuator pengambil objek (elektromagnet), *loop*, fungsi, dan *Finite State Machine* (FSM).
+- **Fokus:** *Drive control*, sensor jarak/warna/gyro/GPS, *proportional line follower*, aktuator elektromagnet, fungsi, *loop*, dan *Finite State Machine* (FSM).
 - **Platform:**
-  - [VEXcode VR](https://vr.vex.com) — arena `Disk Mover`, mode **Python** *(platform utama saat ini)*.
-  - [GearsBot](https://gears.aposteriori.com.sg/) — alternatif 3D *open-source* berbasis Python, bisa mengubah konfigurasi sensor/lengan sendiri.
-  - [Open Roberta Lab](https://lab.open-roberta.org) — alternatif simulator 2D *open-source* berbasis blok (bagus untuk *line follower*).
-- **Modul aktif:** [tahap-1-vexcode-vr/modul-vexcode-vr.md](tahap-1-vexcode-vr/modul-vexcode-vr.md).
+  - [GearsBot](https://gears.aposteriori.com.sg/) — simulator 3D *open-source* berbasis **Python (`ev3dev2`)**, 100% gratis tanpa *paywall* *(platform utama saat ini)*.
+  - [VEXcode VR](https://vr.vex.com) — arena `Disk Mover` *(catatan: versi gratis hanya mendukung mode Blocks; teks Python terkunci di paket Enhanced)*.
+  - [Open Roberta Lab](https://lab.open-roberta.org) — alternatif simulator 2D *open-source* berbasis blok.
+- **Modul aktif:** [tahap-1-gearsbot/modul-gearsbot.md](tahap-1-gearsbot/modul-gearsbot.md).
 
 ### Tahap 2: Fondasi Elektronika, Aktuator & Firmware
 - **Materi:** Sinyal PWM, *H-Bridge motor driver* (L298N, TB6612, BTS7960), kendali motor DC, servo/stepper (*gripper*/*lifter*), *rotary encoder*, dan kendali kecepatan PID.
@@ -69,7 +69,7 @@
 
 | Topik | Pilihan | Keputusan Saat Ini |
 | :--- | :--- | :--- |
-| Simulator Tahap 1 | VEXcode VR / GearsBot / Open Roberta | **VEXcode VR (Python)** |
+| Simulator Tahap 1 | GearsBot / VEXcode VR / Open Roberta | **GearsBot (Python `ev3dev2`)** |
 | Mikrokontroler Tahap 2 | ESP32 / Arduino / Raspberry Pi Pico | *Belum dikunci (rekomendasi: ESP32)* |
 | Penggerak (M1/M2) | Differential / Omni-Mecanum | *Belum dipilih* |
 | Kendali Utama (K1/K2/K3) | Teleop / Line-Grid / AMR ROS 2 | *Belum dipilih* |
